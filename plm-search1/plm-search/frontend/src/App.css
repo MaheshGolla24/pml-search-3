@@ -1,0 +1,24 @@
+.App {
+  min-height: 100vh;
+}
+
+/* Reduce search bar height only on the Search page */
+.search-page--compact-bar [data-testid="search-bar-compact"] > div {
+  padding: 0.4rem !important; /* outer container */
+}
+.search-page--compact-bar [data-testid="search-bar-compact"] button[type="button"] {
+  padding: 0.5rem 0.75rem !important; /* dropdown buttons */
+}
+.search-page--compact-bar [data-testid="search-bar-compact"] button[type="submit"] {
+  padding: 0.45rem 0.9rem !important; /* submit button */
+}
+
+/* Reduce inner icon wrapper size */
+.search-page--compact-bar [data-testid="search-bar-compact"] .p-2.5 {
+  padding: 0.35rem !important;
+}
+
+/* Slightly reduce font-size for compact look */
+.search-page--compact-bar [data-testid="search-bar-compact"] .text-lg {
+  font-size: 1rem !important;
+}
